@@ -39,4 +39,3 @@ Python, SQL, PostgreSQL, Flask, Docker, GitHub Actions, pytest
 - Master's in Advanced Artistic Studies in Flamenco, Flamenco Piano, ESMUC (9.5/10)
 - Título Superior in Piano Performance, Musical Arts, Madrid (9/10)
 
-I am looking for a PhD position in machine learning for music and audio.
