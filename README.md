@@ -8,7 +8,7 @@ I study how models of musical structure and audio representations relate to what
 
 ## Research
 
-**surprisal-eeg** (in progress, code on request). Does note-level musical surprise explain EEG responses to Bach? 24 GRU sequence models in PyTorch and temporal response functions in MNE, with cross-validation nested by piece. Pitch surprisal from the augmented GRU improved EEG prediction in 16 of 20 listeners (Cohen's d = 1.15), more than IDyOM or IDyOMpy, and held across seeds. The rhythm result did not.
+**[surprisal-eeg](https://github.com/1lauraog15-cloud/surprisal-eeg)** . Does note-level musical surprise explain EEG responses to Bach? 24 GRU sequence models in PyTorch and temporal response functions in MNE, with cross-validation nested by piece. Pitch surprisal from the augmented GRU improved EEG prediction in 16 of 20 listeners (Cohen's d = 1.15), more than IDyOM or IDyOMpy, and held across seeds. The rhythm result did not.
 
 **[flamenco-classifier](https://github.com/1lauraog15-cloud/flamenco-classifier)**. Four flamenco *palos* from audio, with features based on mode, cadence and the 12-beat compás. Random Forest on 40 cante100 recordings: cross-validated F1-macro 0.645 ± 0.115 on one split, 0.61 on average over 20 splits. Includes a working note on why standard tempo estimation fails on flamenco. [Live demo](https://flamenco-palo-classifier.streamlit.app/)
 
